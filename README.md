@@ -63,47 +63,28 @@ I designed and implemented the following functionality:
 
 ## Key Features
 
-### 🌐 Multilingual Interface
+### Multilingual Interface
 Switch between **English and Telugu** directly from the Settings module.
 
-### 🤖 AI-Powered Help Assistant
+### AI-Powered Help Assistant
 Uses the **Google Gemini API** to provide natural-language assistance for KisanYantra-related questions.
 
-### 💬 Guided Support
+### Guided Support
 Predefined support topics provide quick answers for common user problems.
 
-### 🎫 Support Ticket Escalation
+### Support Ticket Escalation
 Issues that cannot be resolved through the Help Assistant can be escalated for administrator assistance.
 
-### 👥 Role-Based Architecture
+### Role-Based Architecture
 Separate workflows are provided for:
 
 - Farmers / Users
 - Tractor Owners
 - Administrators
 
-### ⚙️ Settings
+### Settings
 Centralized access to language preferences and Help & Support.
 
 ---
 
-## AI Support Flow
 
-```text
-User Question
-      ↓
-Help Assistant
-      ↓
-Gemini API
-      ↓
-AI Response
-      ↓
-Issue Resolved?
-   ↙       ↘
- Yes        No
- ↓          ↓
-End     Support Ticket
-             ↓
-       Administrator
-             ↓
-          Resolution
